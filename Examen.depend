@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1673438092 source:c:\users\usuario\desktop\examen\main.cpp
+	<iostream>
+	<string.h>
+	<stdlib.h>
+	<time.h>
+

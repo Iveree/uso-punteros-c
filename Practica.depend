@@ -1,0 +1,113 @@
+# depslib dependency file v1.0
+1678368280 source:h:\estructura de datos\practica\main.cpp
+	<iostream>
+	<fstream>
+	"paquete.h"
+	"infopaquetes.h"
+
+1677762998 source:h:\estructura de datos\practica\datospaquetes.cpp
+	<iostream>
+	<fstream>
+	"paquete.h"
+
+1677761738 h:\estructura de datos\practica\paquete.h
+
+1678368138 source:h:\estructura de datos\practica\infopaquetes.cpp
+	<iostream>
+	<fstream>
+	"infopaquetes.h"
+	"paquete.h"
+
+1678364512 h:\estructura de datos\practica\infopaquetes.h
+	"paquete.h"
+	<fstream>
+
+1679330714 source:d:\estructura de datos\practica\datospaquetes.cpp
+	<iostream>
+	<fstream>
+	"declaraciones.h"
+
+1677761738 d:\estructura de datos\practica\paquete.h
+
+1679999172 source:d:\estructura de datos\practica\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<stdlib.h>
+	<conio.h>
+	<string.h>
+	"declaraciones.h"
+
+1678364512 d:\estructura de datos\practica\infopaquetes.h
+	"paquete.h"
+	<fstream>
+
+1680000022 source:d:\estructura de datos\practica\infopaquetes.cpp
+	<iostream>
+	<fstream>
+	<string.h>
+	"declaraciones.h"
+
+1679574672 source:d:\estructura de datos\practica\camion.cpp
+	<iostream>
+	<fstream>
+	<string.h>
+	<stdlib.h>
+	<time.h>
+	"declaraciones.h"
+
+1679412136 d:\estructura de datos\practica\declaraciones.h
+	<fstream>
+
+1679249596 source:c:\users\javier\desktop\rth\huelva\estructura de datos\practica\camion.cpp
+	<iostream>
+	<fstream>
+	<string.h>
+	"declaraciones.h"
+
+1679248804 c:\users\javier\desktop\rth\huelva\estructura de datos\practica\declaraciones.h
+	<fstream>
+
+1679248804 source:c:\users\javier\desktop\rth\huelva\estructura de datos\practica\datospaquetes.cpp
+	<iostream>
+	<fstream>
+	"declaraciones.h"
+
+1679318752 source:c:\users\javier\desktop\rth\huelva\estructura de datos\practica\infopaquetes.cpp
+	<iostream>
+	<fstream>
+	<string.h>
+	"declaraciones.h"
+
+1679318359 source:c:\users\javier\desktop\rth\huelva\estructura de datos\practica\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	"declaraciones.h"
+
+1680177795 source:c:\users\usuario\desktop\practica\infopaquetes.cpp
+	<iostream>
+	<fstream>
+	<string.h>
+	"declaraciones.h"
+
+1680175236 c:\users\usuario\desktop\practica\declaraciones.h
+	<fstream>
+
+1680177983 source:c:\users\usuario\desktop\practica\main.cpp
+	<iostream>
+	<fstream>
+	<cstdlib>
+	<stdlib.h>
+	<conio.h>
+	<string.h>
+	"declaraciones.h"
+
+1680177895 source:c:\users\usuario\desktop\practica\camion.cpp
+	<iostream>
+	<fstream>
+	<string.h>
+	<stdlib.h>
+	<time.h>
+	"declaraciones.h"
+
